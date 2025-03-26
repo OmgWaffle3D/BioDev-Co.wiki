@@ -1,4 +1,4 @@
-Integrantes:
+# Integrantes:
 
 Humberto Figueroa Bouttier | A01722877
 
@@ -10,16 +10,40 @@ Eduardo Patricio Vega Villarreal | A01198876
 
 Diego Maciel Pliego | A01571541
 
+***
 
-Nombre de la consultoría:
+
+# Nombre de la consultoría:
 
 BioDev Co.
 
 
-Slogan de la consultoría:
+***
+
+# Slogan de la consultoría:
 
 "Estrategia, sostenibilidad y comunidad en acción"
 
+***
 
-Logo de la consultoría
+
+# Logo de la consultoría
 ![logo](https://github.com/user-attachments/assets/bd294f91-730c-43e8-be21-1432b0b70747)
+
+
+***
+## Humberto Figueroa Bouttier
+
+| **Categoría**         | **Información** |
+|-----------------------|-----------------|
+| **Carrera**           | Ingeniería en Tecnologías Computacionales |
+| **Ubicación**         | Monterrey, Nuevo León |
+| **Teléfono**          | 81 2513 5589 |
+| **Correo**            | humberto.bouttier@gmail.com |
+| **LinkedIn**          | [Perfil](https://www.linkedin.com/in/humberto-figueroa-bouttier-0a1b25134/) |
+| **Educación**         | - Tecnológico de Monterrey (2023–Actualidad) – Ingeniería en Tecnologías Computacionales, promedio 92, Beca de Liderazgo <br> - Prepa Tec Santa Catarina (2020–2023) – Bachillerato Internacional con Honores, Beca de Liderazgo, Mención Honorífica, Intercambio en Berlín |
+| **Experiencia**       | - Nic Mexico (Intern IT, 2024–Actualidad): Documentación ISO 9001 y customer journeys <br> - Red Blakk (Intern, 2023): Modelo de negocio, sitio web <br> - Kaizen Events (Fundador, 2023–): Eventos, finanzas <br> - ITESM (Embajador, 2021–2022): Visitas guiadas, eventos <br> - Be by Believe (Presidente y Coordinador, 2020–2023): Congreso de liderazgo, voluntariado |
+| **Idiomas**           | Español (Nativo), Inglés (Fluido), Alemán (Avanzado), Francés (Principiante) |
+| **Tecnologías**       | Python, MATLAB, C++, Microsoft Office |
+| **Habilidades**       | Liderazgo, trabajo en equipo, comunicación, gestión de proyectos, creatividad, dirección de equipos |
+| **Cursos**            | - Initiating and Planning Projects (UC Irvine – Coursera, 2023) <br> - Diploma de Desarrollo Estudiantil (Prepa Tec, 2023) |
