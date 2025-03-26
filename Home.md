@@ -90,3 +90,20 @@ Basado en mi experiencia desarrollando aplicaciones web integradas, implementand
 | **Habilidades técnicas** | Herramientas de análisis estadístico, conocimiento de programación |
 
 Basado en mis intereses y experiencia, me gustaría apoyar principalmente a mi equipo con el desarrollo en la plataforma Unity para videojuegos, también me interesa participar en todos los aspectos de la base de datos y desarrollo web para poder aprender más de estos aspectos y contribuir con mi conocimiento de programas y herramientas.
+
+# Diego Maciel Pliego
+
+<img src="https://github.com/user-attachments/assets/1bb76608-0f3b-4c4b-9cb0-814d04d00fd3" alt="Foto de perfil" width="200"
+
+| **Categoría** | **Información** |
+|---------------|-----------------|
+| **Carrera** | Ingeniería en Tecnologías Computacionales |
+| **Ubicación** | Monterrey, Nuevo León |
+| **Teléfono** | 8131619943 |
+| **Correo** | diegomacielpliego@gmail.com |
+| **Educación** | - Tecnológico de Monterrey (2023–2027) – Ingeniería en Tecnologías Computacionales, promedio 86<br> - PrepaTec, Campus Eugenio Garza Sada (2020–2023), promedio 89<br> - UC Berkeley (Ago-Dic 2022): Design Thinking and Entrepreneurship |
+| **Experiencia** | - *Capcom Co. Ltd.* (Narrador oficial, 09/24–03/25): Narración profesional en español de partidas de *Street Fighter 6*, uso de OBS y equipo de grabación/transmisión.<br> - *Kaia* (Mesero, 05/22–05/23): Atención a clientes, preparación de bebidas, comunicación efectiva. |
+| **Idiomas** | Español (Nativo), Inglés (C2 Pearson), Alemán (B2) |
+| **Tecnologías** | Python, C++, C#, Javascript, Matlab, RStudio, SQL, Cisco Packet Tracer |
+| **Habilidades** | Resolución de problemas, pensamiento crítico, comunicación efectiva, trabajo en equipo, liderazgo, improvisación, programación orientada a objetos, análisis de requerimientos, modelado de algoritmos |
+| **Actividades Extracurriculares** | - Jugador Profesional de *Super Smash Bros. Ultimate* (Selección de eSports Borregos, 08/23–Presente)<br> - Profesor Tutor de TI (PrepaNet, 08/24–12/24): Impartición de clases a nivel preparatoria en modalidad en línea. |
