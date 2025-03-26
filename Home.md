@@ -91,6 +91,25 @@ Basado en mi experiencia desarrollando aplicaciones web integradas, implementand
 
 Basado en mis intereses y experiencia, me gustaría apoyar principalmente a mi equipo con el desarrollo en la plataforma Unity para videojuegos, también me interesa participar en todos los aspectos de la base de datos y desarrollo web para poder aprender más de estos aspectos y contribuir con mi conocimiento de programas y herramientas.
 
+## Eduardo Patricio Vega Villarreal
+<img src="https://github.com/user-attachments/assets/713de935-6fea-43a9-b4bb-f8af3afb479d" alt="Foto Eduardo Patricio Vega Villarreal" width="200"/>
+
+| **Categoría** | **Información** |
+|-----------|-------------|
+| **Carrera** | Ingeniería en Tecnologías Computacionales |
+| **Ubicación** | Monterrey, Nuevo León |
+| **Teléfono** | +52 81 1047 3861 |
+| **Correo** | A01198876@tec.mx |
+| **Educación** | Tecnológico de Monterrey (2023-Actualidad ) – Ingeniería en Tecnologías Computacionales, promedio 92, Prepa Tec, Campus Garza Sada, Beca a la excelencia académica |
+| **Experiencia** |Ikusi – Se trabajó en una propuesta de una red de una empresa con varias sedes internacionales y nacionales. - Diagnóstico, Propuesta, Simulación  - Diagnóstico, Propuesta, Simulación |
+| **Idiomas** | Español (Nativo), Inglés - B2, Japonés - N5 |
+| **Tecnologías** | Unity - Básico, MySql - Basico, Visual Studio Code - Intermedio, Clip Studio Paint - Básico, Python - Intermedio, C++ - Intermedio, Javascript - Básico , HTML - Basico , CSS - Básico, Cisco Packet Tracer - Basico|
+| **Habilidades** |  Habilidad de resolver problemas, trabajar individualmente y en equipo |
+| **Habilidades técnicas** | Herramientas de análisis estadístico y conocimiento en lenguajes de programación |
+
+Basandome en mis intereses personales dentro de las oportunidades de trabajo futuras como de intereses propios, me gustaria trabajar mas en el desarrollo del videojuego en Unity y un poco de desarrollo fullstack en el prpyecto.
+
+
 ## Diego Maciel Pliego
 
 <img src="https://github.com/user-attachments/assets/e108b621-d30e-439e-9e37-59979a23ffbb" alt="Foto Diego Maciel" width="200"/>
