@@ -28,8 +28,7 @@ BioDev Co.
 
 
 # Logo de la consultoría
-![logo](https://github.com/user-attachments/assets/bd294f91-730c-43e8-be21-1432b0b70747)
-
+<img src="https://github.com/user-attachments/assets/bd294f91-730c-43e8-be21-1432b0b70747" alt="logo BioDev" width="200"/>
 
 ***
 ## Humberto Figueroa Bouttier
