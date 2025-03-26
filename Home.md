@@ -33,7 +33,7 @@ Diego Maciel Pliego | A01571541
 </div>
 
 ***
-## Humberto Figueroa Bouttier
+## Humberto Figueroa Bouttier - Product Owner
 <img src="https://github.com/user-attachments/assets/658c23be-c54e-4c2f-af63-198376165831" alt="Foto Humberto" width="200"/>
 
 | **Categoría**         | **Información** |
@@ -52,7 +52,7 @@ Diego Maciel Pliego | A01571541
 
 Con base en mi experiencia en documentación de procesos, diseño web y liderazgo de proyectos, quiero ayudar en todo lo que pueda y hacer que AWAQ tenga una resolucion a su problema buena además me gustaria involucrarme activamente en todos los aspectos del proyecto para aprender lo más posible. Me gustaria en especial ayudar en lo de Bases de Datos.
 
-## Roberto Diego Peiro Loera
+## Roberto Diego Peiro Loera - Scrum Master
 <img src="https://github.com/user-attachments/assets/4530e209-5b39-4077-9615-fcd913487b22" alt="foto RP" width="200"/>
 
 
