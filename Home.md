@@ -1,9 +1,13 @@
 Integrantes:
 
 Humberto Figueroa Bouttier | A01722877
+
 Roberto Diego Peiro Loera | A00839309
+
 Edgar Salazar Rios | A01286059
+
 Eduardo Patricio Vega Villarreal | A01198876
+
 Diego Maciel Pliego | A01571541
 
 Nombre de la consultoría:
