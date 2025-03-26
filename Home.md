@@ -73,7 +73,7 @@ Con base en mi experiencia en documentación de procesos, diseño web y liderazg
 
 Basado en mi experiencia desarrollando aplicaciones web integradas, implementando dashboards analíticos y diseñando infraestructuras de red optimizadas, y en mi liderazgo y buen trabajo en equipo, puedo aportar soluciones tecnológicas completas que mejoren los procesos de su empresa. Mis habilidades en programación (Python, C++, SQL), análisis de datos y configuración de redes me permiten abordar diversos desafíos técnicos, mientras que mi capacidad de liderazgo, comunicación efectiva y trabajo en equipo aseguran una colaboración productiva en entornos dinámicos.
 
-## Edgar Salazar Rios
+## Edgar Salazar Rios - Desarollador
 <img src="https://github.com/user-attachments/assets/9c681dfc-627a-4980-be88-90859143d606" alt="Foto Edgar Salazar Rios" width="200"/>
 
 | **Categoría** | **Información** |
@@ -91,7 +91,7 @@ Basado en mi experiencia desarrollando aplicaciones web integradas, implementand
 
 Basado en mis intereses y experiencia, me gustaría apoyar principalmente a mi equipo con el desarrollo en la plataforma Unity para videojuegos, también me interesa participar en todos los aspectos de la base de datos y desarrollo web para poder aprender más de estos aspectos y contribuir con mi conocimiento de programas y herramientas.
 
-## Eduardo Patricio Vega Villarreal
+## Eduardo Patricio Vega Villarreal - Desarollador
 <img src="https://github.com/user-attachments/assets/713de935-6fea-43a9-b4bb-f8af3afb479d" alt="Foto Eduardo Patricio Vega Villarreal" width="200"/>
 
 | **Categoría** | **Información** |
@@ -110,7 +110,7 @@ Basado en mis intereses y experiencia, me gustaría apoyar principalmente a mi e
 Basandome en mis intereses personales dentro de las oportunidades de trabajo futuras como de intereses propios, me gustaria trabajar mas en el desarrollo del videojuego en Unity y un poco de desarrollo fullstack en el proyecto.
 
 
-## Diego Maciel Pliego
+## Diego Maciel Pliego - Desarollador
 
 <img src="https://github.com/user-attachments/assets/e108b621-d30e-439e-9e37-59979a23ffbb" alt="Foto Diego Maciel" width="200"/>
 
