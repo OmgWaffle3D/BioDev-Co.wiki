@@ -47,3 +47,6 @@ BioDev Co.
 | **Tecnologías**       | Python, MATLAB, C++, Microsoft Office |
 | **Habilidades**       | Liderazgo, trabajo en equipo, comunicación, gestión de proyectos, creatividad, dirección de equipos |
 | **Cursos**            | - Initiating and Planning Projects (UC Irvine – Coursera, 2023) <br> - Diploma de Desarrollo Estudiantil (Prepa Tec, 2023) |
+
+Con base en mi experiencia en documentación de procesos, diseño web y liderazgo de proyectos, quiero ayudar en todo lo que pueda y hacer que AWAQ tenga una resolucion a su problema buena además. Me gustaria involucrarme activamente en todos los aspectos del proyecto para aprender lo más posible.
+
