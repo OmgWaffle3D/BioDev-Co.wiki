@@ -107,7 +107,7 @@ Basado en mis intereses y experiencia, me gustaría apoyar principalmente a mi e
 | **Habilidades** |  Habilidad de resolver problemas, trabajar individualmente y en equipo |
 | **Habilidades técnicas** | Herramientas de análisis estadístico y conocimiento en lenguajes de programación |
 
-Basandome en mis intereses personales dentro de las oportunidades de trabajo futuras como de intereses propios, me gustaria trabajar mas en el desarrollo del videojuego en Unity y un poco de desarrollo fullstack en el prpyecto.
+Basandome en mis intereses personales dentro de las oportunidades de trabajo futuras como de intereses propios, me gustaria trabajar mas en el desarrollo del videojuego en Unity y un poco de desarrollo fullstack en el proyecto.
 
 
 ## Diego Maciel Pliego
