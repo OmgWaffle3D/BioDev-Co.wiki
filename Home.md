@@ -68,3 +68,20 @@ Con base en mi experiencia en documentación de procesos, diseño web y liderazg
 | **Cursos** | - Python - CodewithMosh (2023)<br>- Computer Science - Codecademy (2024-2025)<br>- JavaScript - Udemy (2022) |
 
 Basado en mi experiencia desarrollando aplicaciones web integradas, implementando dashboards analíticos y diseñando infraestructuras de red optimizadas, y en mi liderazgo y buen trabajo en equipo, puedo aportar soluciones tecnológicas completas que mejoren los procesos de su empresa. Mis habilidades en programación (Python, C++, SQL), análisis de datos y configuración de redes me permiten abordar diversos desafíos técnicos, mientras que mi capacidad de liderazgo, comunicación efectiva y trabajo en equipo aseguran una colaboración productiva en entornos dinámicos.
+
+## Edgar Salazar Rios
+<img src="https://github.com/user-attachments/assets/9c681dfc-627a-4980-be88-90859143d606" alt="Foto Edgar Salazar Rios" width="200"/>
+
+| **Categoría** | **Información** |
+|-----------|-------------|
+| **Carrera** | Ingeniería en Tecnologías Computacionales |
+| **Ubicación** | Monterrey, Nuevo León |
+| **Teléfono** | +52 81 2731 9324 |
+| **Correo** | A01286059@tec.mx |
+| **Educación** | - Tecnológico de Monterrey (2023-Actualidad ), – Ingeniería en Tecnologías Computacionales, promedio 93.25, Beca del al Talento Académico |
+| **Experiencia** |Ikusi – Se trabajó en dar una propuesta de una red conectada para sedes de una empresa - Diagnóstico, Propuesta, Simulación |
+| **Idiomas** | Español (Nativo), Inglés (C2) |
+| **Tecnologías** | Photoshop - intermedio, Unity - básico, GameMaker - básico, MySQL - básico, Visual Studio Code - intermedio, Python - Intermedio, C++ - Básico, MATLAB - Intermedio, Microsoft Office - Avanzado, Cisco Packet Tracer - Intermedio, WireShark - Intermedio|
+| **Habilidades** | Análisis y resolución de problemas, Capacidad de análisis y síntesis, pensamiento crítico, capacidad de planeación para proyectos |
+| **Habilidades técnicas** | Herramientas de análisis estadístico, conocimiento de programación |
+
