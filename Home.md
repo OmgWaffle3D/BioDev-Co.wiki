@@ -91,9 +91,11 @@ Basado en mi experiencia desarrollando aplicaciones web integradas, implementand
 
 Basado en mis intereses y experiencia, me gustaría apoyar principalmente a mi equipo con el desarrollo en la plataforma Unity para videojuegos, también me interesa participar en todos los aspectos de la base de datos y desarrollo web para poder aprender más de estos aspectos y contribuir con mi conocimiento de programas y herramientas.
 
-# Diego Maciel Pliego
+## Diego Maciel Pliego
 
-<img src="https://github.com/user-attachments/assets/1bb76608-0f3b-4c4b-9cb0-814d04d00fd3" alt="Foto de perfil" width="200"
+<img src="https://github.com/user-attachments/assets/9c681dfc-627a-4980-be88-90859143d606" alt="Foto Edgar Salazar Rios" width="200"/>
+![WhatsApp Image 2025-03-26 at 11 48 47 AM](https://github.com/user-attachments/assets/e108b621-d30e-439e-9e37-59979a23ffbb)
+
 
 | **Categoría** | **Información** |
 |---------------|-----------------|
