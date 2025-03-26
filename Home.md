@@ -85,4 +85,4 @@ Basado en mi experiencia desarrollando aplicaciones web integradas, implementand
 | **Habilidades** | Análisis y resolución de problemas, Capacidad de análisis y síntesis, pensamiento crítico, capacidad de planeación para proyectos |
 | **Habilidades técnicas** | Herramientas de análisis estadístico, conocimiento de programación |
 
-Basado en mis intereses y experiencia, me gustaría apoyar principalmente a mi equipo con el desarrollo en la plataforma Unity para videojuegos, tambien me interesa participar en todos los aspectos de la base de datos y desarrollo web para poder aprender más de estos aspectos y conrtibuir con mi conocimiento de programas y herramientas.
+Basado en mis intereses y experiencia, me gustaría apoyar principalmente a mi equipo con el desarrollo en la plataforma Unity para videojuegos, también me interesa participar en todos los aspectos de la base de datos y desarrollo web para poder aprender más de estos aspectos y contribuir con mi conocimiento de programas y herramientas.
