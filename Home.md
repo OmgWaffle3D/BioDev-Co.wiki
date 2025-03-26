@@ -78,7 +78,7 @@ Basado en mi experiencia desarrollando aplicaciones web integradas, implementand
 | **Ubicación** | Monterrey, Nuevo León |
 | **Teléfono** | +52 81 2731 9324 |
 | **Correo** | A01286059@tec.mx |
-| **Educación** | - Tecnológico de Monterrey (2023-Actualidad ), – Ingeniería en Tecnologías Computacionales, promedio 93.25, Beca del al Talento Académico |
+| **Educación** | Tecnológico de Monterrey (2023-Actualidad ) – Ingeniería en Tecnologías Computacionales, promedio 93.25, Beca a la excelencia académica, Prepa Tec, Campus Garza Lagüera, Beca a la excelencia académica |
 | **Experiencia** |Ikusi – Se trabajó en dar una propuesta de una red conectada para sedes de una empresa - Diagnóstico, Propuesta, Simulación |
 | **Idiomas** | Español (Nativo), Inglés (C2) |
 | **Tecnologías** | Photoshop - intermedio, Unity - básico, GameMaker - básico, MySQL - básico, Visual Studio Code - intermedio, Python - Intermedio, C++ - Básico, MATLAB - Intermedio, Microsoft Office - Avanzado, Cisco Packet Tracer - Intermedio, WireShark - Intermedio|
