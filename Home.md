@@ -93,8 +93,8 @@ Basado en mis intereses y experiencia, me gustaría apoyar principalmente a mi e
 
 ## Diego Maciel Pliego
 
-<img src="https://github.com/user-attachments/assets/9c681dfc-627a-4980-be88-90859143d606" alt="Foto Edgar Salazar Rios" width="200"/>
-![WhatsApp Image 2025-03-26 at 11 48 47 AM](https://github.com/user-attachments/assets/e108b621-d30e-439e-9e37-59979a23ffbb)
+<img src="https://github.com/user-attachments/assets/e108b621-d30e-439e-9e37-59979a23ffbb" alt="Foto Diego Maciel" width="200"/>
+
 
 
 | **Categoría** | **Información** |
