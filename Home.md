@@ -50,18 +50,20 @@ BioDev Co.
 
 Con base en mi experiencia en documentación de procesos, diseño web y liderazgo de proyectos, quiero ayudar en todo lo que pueda y hacer que AWAQ tenga una resolucion a su problema buena además me gustaria involucrarme activamente en todos los aspectos del proyecto para aprender lo más posible.
 
-| Categoría | Información |
+## Roberto Diego Peiro Loera
+
+| **Categoría** | **Información** |
 |-----------|-------------|
-| Carrera | Ingeniería en Tecnologías Computacionales |
-| Ubicación | Monterrey, Nuevo León |
-| Teléfono | +52 (664) 819 7205 |
-| Correo | robertopeiro12@gmail.com |
-| LinkedIn | [LinkedIn](https://www.linkedin.com/) |
-| Educación | - Tecnológico de Monterrey (2023–Actualidad) – Ingeniería en Tecnologías Computacionales, promedio 94, Beca del 50% al Talento Académico |
-| Experiencia | - SINMEX Colective (Analista de Datos, 12/24-02/25): Análisis de datos, dashboards interactivos, gestión de bases de datos |
-| Idiomas | Español (Nativo), Inglés (C1) |
-| Tecnologías | Python, C++, Excel, R Studio, SQL, Cisco PacketTracker |
-| Habilidades | Liderazgo, resolución de problemas, trabajo en equipo, adaptabilidad, persistencia, inteligencia emocional, comunicación efectiva |
-| Cursos | - Python - CodewithMosh (2023)<br>- Computer Science - Codecademy (2024-2025)<br>- JavaScript - Udemy (2022) |
+| **Carrera** | Ingeniería en Tecnologías Computacionales |
+| **Ubicación** | Monterrey, Nuevo León |
+| **Teléfono** | +52 (664) 819 7205 |
+| **Correo** | robertopeiro12@gmail.com |
+| **LinkedIn** | [LinkedIn](https://www.linkedin.com/) |
+| **Educación** | - Tecnológico de Monterrey (2023–Actualidad) – Ingeniería en Tecnologías Computacionales, promedio 94, Beca del 50% al Talento Académico |
+| **Experiencia** | - SINMEX Colective (Analista de Datos, 12/24-02/25): Análisis de datos, dashboards interactivos, gestión de bases de datos |
+| **Idiomas** | Español (Nativo), Inglés (C1) |
+| **Tecnologías** | Python, C++, Excel, R Studio, SQL, Cisco PacketTracker |
+| **Habilidades** | Liderazgo, resolución de problemas, trabajo en equipo, adaptabilidad, persistencia, inteligencia emocional, comunicación efectiva |
+| **Cursos** | - Python - CodewithMosh (2023)<br>- Computer Science - Codecademy (2024-2025)<br>- JavaScript - Udemy (2022) |
 
 Basado en mi experiencia desarrollando aplicaciones web integradas, implementando dashboards analíticos y diseñando infraestructuras de red optimizadas, y en mi liderazgo y buen trabajo en equipo, puedo aportar soluciones tecnológicas completas que mejoren los procesos de su empresa. Mis habilidades en programación (Python, C++, SQL), análisis de datos y configuración de redes me permiten abordar diversos desafíos técnicos, mientras que mi capacidad de liderazgo, comunicación efectiva y trabajo en equipo aseguran una colaboración productiva en entornos dinámicos.
