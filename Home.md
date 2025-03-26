@@ -15,14 +15,14 @@ Diego Maciel Pliego | A01571541
 
 # Nombre de la consultoría:
 
-BioDev Co.
+###BioDev Co.
 
 
 ***
 
 # Slogan de la consultoría:
 
-"Estrategia, sostenibilidad y comunidad en acción"
+###"Estrategia, sostenibilidad y comunidad en acción"
 
 ***
 
