@@ -33,6 +33,7 @@ BioDev Co.
 
 ***
 ## Humberto Figueroa Bouttier
+<img src="https://github.com/user-attachments/assets/658c23be-c54e-4c2f-af63-198376165831" alt="Foto Humberto" width="200"/>
 
 | **Categoría**         | **Información** |
 |-----------------------|-----------------|
@@ -44,7 +45,7 @@ BioDev Co.
 | **Educación**         | - Tecnológico de Monterrey (2023–Actualidad) – Ingeniería en Tecnologías Computacionales, promedio 92, Beca de Liderazgo <br> - Prepa Tec Santa Catarina (2020–2023) – Bachillerato Internacional con Honores, Beca de Liderazgo, Mención Honorífica, Intercambio en Berlín |
 | **Experiencia**       | - Nic Mexico (Intern IT, 2024–Actualidad): Documentación ISO 9001 y customer journeys <br> - Red Blakk (Intern, 2023): Modelo de negocio, sitio web <br> - Kaizen Events (Fundador, 2023–): Eventos, finanzas <br> - ITESM (Embajador, 2021–2022): Visitas guiadas, eventos <br> - Be by Believe (Presidente y Coordinador, 2020–2023): Congreso de liderazgo, voluntariado |
 | **Idiomas**           | Español (Nativo), Inglés (Fluido), Alemán (Avanzado), Francés (Principiante) |
-| **Tecnologías**       | Python, MATLAB, C++, Microsoft Office |
+| **Tecnologías**       | Python, MATLAB, C++, Microsoft Office, SQL, Packet Tracer |
 | **Habilidades**       | Liderazgo, trabajo en equipo, comunicación, gestión de proyectos, creatividad, dirección de equipos |
 | **Cursos**            | - Initiating and Planning Projects (UC Irvine – Coursera, 2023) <br> - Diploma de Desarrollo Estudiantil (Prepa Tec, 2023) |
 
